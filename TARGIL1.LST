@@ -1,0 +1,49 @@
+Microsoft (R) Macro Assembler Version 5.00                  11/14/22 16:55:02
+                                                             Page     1-1
+
+
+				 
+ 0000				code segment 
+				assume cs: code 
+ 0000				start: 
+ 0000  B8 0006			mov ax, 6 
+ 0003  BB 0001			mov bx, 1 
+ 0006  8B C8			mov cx, ax 
+ 0008  3B CB			f1: cmp cx,bx 
+ 000A  74 05			je sof 
+ 000C  F7 E3			mul bx 
+ 000E  43			inc bx 
+ 000F  75 F7			jne f1 
+ 0011				sof: 
+ 0011				code ends 
+				end start 
+Microsoft (R) Macro Assembler Version 5.00                  11/14/22 16:55:02
+                                                             Symbols-1
+
+
+Segments and Groups:
+
+                N a m e         	Length	 Align	Combine Class
+
+CODE . . . . . . . . . . . . . .  	0011	PARA	NONE	
+
+Symbols:            
+
+                N a m e         	Type	 Value	 Attr
+
+F1 . . . . . . . . . . . . . . .  	L NEAR	0008	CODE
+
+SOF  . . . . . . . . . . . . . .  	L NEAR	0011	CODE
+START  . . . . . . . . . . . . .  	L NEAR	0000	CODE
+
+@FILENAME  . . . . . . . . . . .  	TEXT  targil1		
+
+
+     15 Source  Lines
+     15 Total   Lines
+      6 Symbols
+
+  51202 + 465326 Bytes symbol space free
+
+      0 Warning Errors
+      0 Severe  Errors

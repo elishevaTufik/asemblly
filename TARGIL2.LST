@@ -1,0 +1,44 @@
+Microsoft (R) Macro Assembler Version 5.00                  11/28/22 17:08:21
+                                                             Page     1-1
+
+
+ 0000				code segment  
+				assume cs:code 
+ 0000				start: 
+ 0000  B9 0081			mov cx, 81h 
+ 0003  BB 0200			mov bx, 200h 
+ 0006				next: 
+ 0006  C6 07 FF			mov byte ptr[bx], 0ffh 
+ 0009  83 C3 02			add bx, 2 
+ 000C  E2 F8			loop next 
+ 000E				code ends 
+				end start 
+Microsoft (R) Macro Assembler Version 5.00                  11/28/22 17:08:21
+                                                             Symbols-1
+
+
+Segments and Groups:
+
+                N a m e         	Length	 Align	Combine Class
+
+CODE . . . . . . . . . . . . . .  	000E	PARA	NONE	
+
+Symbols:            
+
+                N a m e         	Type	 Value	 Attr
+
+NEXT . . . . . . . . . . . . . .  	L NEAR	0006	CODE
+
+START  . . . . . . . . . . . . .  	L NEAR	0000	CODE
+
+@FILENAME  . . . . . . . . . . .  	TEXT  targil2		
+
+
+     11 Source  Lines
+     11 Total   Lines
+      5 Symbols
+
+  51088 + 465440 Bytes symbol space free
+
+      0 Warning Errors
+      0 Severe  Errors
